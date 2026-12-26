@@ -57,4 +57,8 @@ Built with C Programming.
 
 ## 📸 Output 1
 
-![Project Output]{output1.png]
+![Project Output](output1.png)
+
+## 📸 Output 2
+
+![Project Output](ouput2.png)
