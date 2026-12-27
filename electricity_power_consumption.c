@@ -139,7 +139,7 @@ int main()
             printf("\nERROR - INVALID CHOICE\n");
             break;
         }
-        printf("\n\nDO YOU WANT TO CONTINUE THE PROGRAM?\n");
+        printf("\n\nDO YOU WANT TO GENREATE A NEW BILL?\n");
         printf("\nPRESS Y TO CONTINUE THE PROGRAM\n");
         printf("PRESS N TO END THE PROGRAM\n");
         printf("\nWHAT'D YOU LIKE: ");
